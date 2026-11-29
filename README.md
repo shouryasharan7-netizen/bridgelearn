@@ -2,6 +2,7 @@
 
 > **STEM2Connect AI Hackathon 2026 — Education Track**
 > An adaptive accessibility study studio and burnout-aware academic pacer that turns dense STEM material and overwhelming syllabi into calm, Socratic mastery.
+> **Live App:** https://bridgelearn-omega.vercel.app
 
 ---
 
@@ -56,3 +57,4 @@ npm run build
 In accordance with STEM2Connect AI Hackathon guidelines:
 - **Runtime AI Feature:** Optional integration with **Google Gemini API (`gemini-2.5-flash`)** for passage structuring and Feynman explanation evaluation, paired with a custom client-side TypeScript NLP & scheduling engine (`src/engine/localNlp.ts`, `src/engine/syllabusPlanner.ts`) and browser **Web Speech API** (`speechSynthesis` & `SpeechRecognition`) for zero-credit accessibility.
 - **AI Coding Assistant Attribution:** Built with **Antigravity (Gemini 4 Hydrogen)** for architecture brainstorming, UI/UX accessibility tokens, TDD test-suite generation, React/TypeScript implementation, and documentation drafting. All code, tests, and production builds were reviewed and verified locally.
+- **Demo Video Narration:** The submitted walkthrough video was automatically recorded on the live Vercel deployment using Playwright and narrated with neural text-to-speech (`edge-tts`).

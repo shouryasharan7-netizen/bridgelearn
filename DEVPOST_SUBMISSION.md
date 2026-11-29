@@ -29,6 +29,7 @@ BridgeLearn connects two tightly integrated workspaces:
 ## How We Used AI
 - **In-App Hybrid AI:** BridgeLearn supports **Google Gemini (`gemini-2.5-flash`)** via an optional session-only API key for richer passage structuring and Feynman evaluation, while shipping a custom **Zero-Key Local Smart Engine** (readability scoring, concept-edge extraction, ESL simplification, bionic formatting, Feynman semantic/causal rubric grading, and capacity-aware schedule rebalancing) plus browser **Web Speech API** so every judge and student can run 100% of features with zero API credits.
 - **AI Coding Assistant Attribution:** We used **Antigravity (Gemini 4 Hydrogen)** to help design the architecture, enforce WCAG AA UI/UX standards (`Atkinson Hyperlegible` + `Crimson Pro`), write unit tests with Vitest using TDD, and accelerate React/TypeScript implementation. Every test and production build was verified locally.
+- **Demo Video Attribution:** Our live demo video (`https://bridgelearn-omega.vercel.app`) was captured via automated browser walkthrough (Playwright) with neural text-to-speech narration (`edge-tts`).
 
 ## Challenges We Ran Into
 - Designing an accessible UI that adapts typography, spacing, chunking, and audio highlighting without feeling cluttered.
