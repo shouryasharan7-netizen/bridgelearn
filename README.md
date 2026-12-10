@@ -4,6 +4,8 @@
 > An adaptive accessibility study studio and burnout-aware academic pacer that turns dense STEM material and overwhelming syllabi into calm, Socratic mastery.
 > **Live App:** https://bridgelearn-omega.vercel.app
 
+![BridgeLearn Live Preview](docs/preview.png)
+
 ---
 
 ## The Problem
